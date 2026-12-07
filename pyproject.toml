@@ -1,0 +1,13 @@
+[project]
+name = "streaming-tool-call-parser"
+version = "0.1.0"
+description = "Incremental parser for streamed LLM tool calls: reads partial JSON arguments as they arrive and tells you the moment each argument is complete."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
